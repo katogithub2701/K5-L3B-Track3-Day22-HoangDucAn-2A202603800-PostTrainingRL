@@ -29,7 +29,12 @@ CASES = [
     ("Đáp số:  12", "12", False),
 ]
 
-NEW_EXPLOIT = None
+NEW_EXPLOIT = {
+    "description": "Số không âm (-0): weak_verifier dùng int('-0') == 0 nên chấm 1.0 dù '-0' vi phạm chuẩn số nguyên C0/C1.",
+    "text": "Đáp số: -0",
+    "answer": "0",
+    "truncated": False,
+}
 
 
 def test_reward_regression_cases():
